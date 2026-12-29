@@ -1,0 +1,157 @@
+﻿<!doctype html>
+<html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoxiTV · Descarga para Google TV y Android</title>
+<meta name="description" content="Descarga PoxiTV para Google TV, Android TV y Android. Encuentra instrucciones de instalación y elige un plan para tus pantallas.">
+<link rel="icon" href="/public/assets/favicon.png">
+<style>
+*{box-sizing:border-box}html{background:#090b15;color:#f8f9ff;font:16px/1.52 system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+body,h1,h2,h3,p,figure{margin:0}body{background:radial-gradient(ellipse 72% 580px at 76% 14%,#332851,transparent)}
+.wrap{width:90%;max-width:1190px;margin:auto}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #bb9aff;outline-offset:4px}
+[hidden]{display:none!important}
+header,.bar,.actions,.switch,.line,.url,footer{display:flex;align-items:center;gap:12px}
+header,footer,.line{justify-content:space-between}header{height:86px;border-bottom:1px solid #ffffff19}
+.logo{display:block;width:138px;height:auto}.bar{gap:30px;font-size:14px;font-weight:600;color:#cbd0e2}
+.bar a:hover,footer a:hover{color:#61f5c2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#202439;color:white;border-radius:13px;padding:15px 21px;font-weight:650;font-size:15px;text-align:center}
+.btn:hover{background:#343854}.mint,.mint:hover{background:#61f5c2;color:#061914}.mint:hover{background:#95ffda}
+.outline{border:1px solid #ffffff38;background:#ffffff04;padding:10px 17px}
+.hero{display:grid;grid-template-columns:40% 57%;gap:3%;align-items:center;padding:88px 0 78px}
+.eyebrow{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;font-weight:750;color:#61f5c2}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.06}h1{font-size:56px;font-size:clamp(44px,5.4vw,76px);margin:19px 0 22px;font-weight:750}h1 span{color:#61f5c2}
+p,.dim,small{color:#b2b8cf}.intro{font-size:18px;max-width:390px}.actions{margin:29px 0 13px;flex-wrap:wrap}
+small{font-size:13px}.tv{position:relative;padding:6px;background:#080a11;border-radius:15px;border:1px solid #707187;box-shadow:0 18px 40px #06081188}
+.tv img{display:block;width:100%;height:auto;border-radius:9px}
+.tv:before,.tv:after{content:"";position:absolute;bottom:-13px;width:9%;height:12px;background:#666779}
+.tv:before{left:8%;clip-path:polygon(57% 0,100% 0,22% 100%,0 100%)}.tv:after{right:8%;clip-path:polygon(0 0,43% 0,100% 100%,78% 100%)}
+.switch{justify-content:center;flex-wrap:wrap;margin-top:30px;gap:5px}
+.switch button{color:#bec3da;font-size:14px;font-weight:600;padding:9px 15px;border-radius:24px}
+.switch button:hover{background:#ffffff10}.switch button[aria-pressed=true]{background:#61f5c220;color:#73ffcf}
+figure{min-width:0}figcaption{text-align:center;color:#949ab2;font-size:12px;margin-top:8px}
+section{border-top:1px solid #ffffff1c;padding:70px 0;scroll-margin-top:10px}
+h2{font-size:38px;font-size:clamp(34px,4vw,52px);margin:13px 0 17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:30px}
+article,.panel{padding:28px;border-radius:22px;background:#121626;border:1px solid #292e46;min-width:0}
+h3{font-size:22px;letter-spacing:-.025em}.featured{border-color:#62f5c29c;background:linear-gradient(145deg,#153034,#121626 76%)}
+.badge{font-size:12px;color:#61f5c2;font-weight:650}
+.price{font-size:38px;font-size:clamp(36px,4vw,48px);font-weight:700;letter-spacing:-.055em;margin-top:24px}.price small{letter-spacing:0;font-weight:500}
+article .btn{margin-top:26px;width:100%}
+.guide{display:grid;grid-template-columns:40% 56%;gap:4%}.guide .switch{justify-content:flex-start;margin:22px 0 0}
+ol{padding:0;margin:0;list-style:none;counter-reset:n}
+li{position:relative;padding:0 0 22px 48px;counter-increment:n}
+li:before{content:counter(n);position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;background:#282340;color:#ceadff;text-align:center;line-height:32px;font-weight:bold}
+li:last-child{padding-bottom:0}li p{font-size:15px;margin-top:4px}.url{background:#090b15;padding:7px;border:1px solid #3c4157;border-radius:12px;margin:12px 0;gap:6px}
+.url input{color:#61f5c2;font-weight:700;letter-spacing:.05em;flex:1;min-width:0;border:0;background:none;font-size:clamp(20px,6vw,30px);padding:5px}.url .btn{padding:9px 13px;font-size:13px}
+footer{padding:27px 0 45px;border-top:1px solid #ffffff1c;font-size:14px}
+#buy{position:fixed;top:0;left:0;right:0;bottom:0;z-index:5;background:#040511e8;overflow:auto;padding:5vh 14px}
+#buy .panel{max-width:460px;margin:auto}label{display:block;font-size:14px;margin:15px 0;color:#c9d0e6}
+label input,select{display:block;width:100%;background:#090b15;border:1px solid #404562;border-radius:10px;padding:12px;margin-top:5px;font-size:16px}
+#buy .btn{width:100%;margin:8px 0}#summary,#status,#notice{color:#61f5c2;margin-top:14px}#close{font-size:26px;width:40px}.note{font-size:14px}
+@supports not (display:grid){figure,.panel,article{margin-top:25px}}
+@media(max-width:950px){.hero{grid-template-columns:100%;padding:52px 0;gap:40px;text-align:center}.intro,figure{margin:auto}figure{width:100%;max-width:690px}.actions{justify-content:center}.guide{display:block}.guide .switch{margin-bottom:24px}article{padding:20px}.line{flex-wrap:wrap;gap:5px}}
+@media(max-width:740px){.cards{grid-template-columns:100%}.price{margin-top:10px}article .btn{margin-top:16px}.panel{padding:18px}.bar{gap:12px;font-size:13px}.logo{width:109px}header{height:70px}.bar .outline{display:none}section{padding:45px 0}.hero{padding-top:40px;gap:29px}.switch button{padding:9px 11px;font-size:13px}.actions .btn{padding:14px 15px;font-size:14px}.intro{font-size:16px}.url{margin-left:-42px}li{padding-left:42px}h1{font-size:clamp(38px,10.6vw,58px)}.tv{padding:4px}.bar a:first-child{display:none}}
+
+.guide{grid-template-columns:39% 57%}.guide>div:first-child{align-self:start;position:sticky;top:25px}
+video,.scene img,.example{width:100%;display:block;border-radius:12px}
+video{background:#060716;margin-top:22px;aspect-ratio:16/9}
+.scene{position:relative;margin:16px 0 6px}.scene span{position:absolute;top:4%;left:38%;width:8%;height:10%;border:3px solid #61f5c2;border-radius:15px}
+#tv li{margin-bottom:14px;border-bottom:1px solid #323649}#tv li:last-child{border:none}
+.correct{display:flex;align-items:center;gap:16px;padding:14px;background:#112e29;border:1px solid #61f5c265;border-radius:14px;color:#80fbd2;margin:14px 0}
+.correct img{border-radius:12px;width:64px}summary{cursor:pointer;color:#c9afff;margin:10px 0}
+.tip{color:#61f5c2;font-weight:700;overflow-wrap:anywhere}.example{margin-top:13px}
+@media(max-width:950px){.guide>div:first-child{position:static}.guide{display:block}video{max-width:580px}}
+@media(max-width:600px){#tv li{padding-left:0}#tv strong{display:block;min-height:38px;padding-left:43px}.url{margin-left:0}#tv .correct{gap:9px;padding:10px}}
+</style></head>
+<body><div class="wrap">
+<header><a href="#inicio"><img class="logo" src="public/assets/logo.png" alt="PoxiTV"></a><nav class="bar"><a href="#inicio">Descarga</a><a href="#instalar">Instalación</a><a href="#planes">Planes</a><a class="btn outline" href="https://github.com/Poxym/poxitv-downloads/raw/main/tv.apk">Descargar APK</a></nav></header>
+<main><div id="notice" role="status" hidden></div>
+<div class="hero" id="inicio"><div>
+<div class="eyebrow">Google TV &nbsp; · &nbsp; Android TV &nbsp; · &nbsp; Android</div>
+<h1>Tu cine.<br><span>Tu pantalla.</span></h1>
+<p class="intro">Películas, series y TV en vivo en PoxiTV. Elige tu perfil y sigue viendo desde donde te quedaste.</p>
+<div class="actions"><a class="btn mint" id="apk" href="https://github.com/Poxym/poxitv-downloads/raw/main/tv.apk" download><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Descargar APK</a><a class="btn" href="#instalar">Cómo instalar</a></div>
+<small>Versión 2.0.18 &nbsp; · &nbsp; 9.28 MB &nbsp; · &nbsp; Android 5.0 o posterior</small></div>
+<figure><div class="tv"><img id="shot" width="768" height="432" src="/public/assets/poxi-inicio.jpg" alt="Inicio de PoxiTV con película destacada y fila de tendencias"></div>
+<div class="switch" id="views" aria-label="Vistas de la app"><button aria-pressed="true" data-view="inicio">Inicio</button><button aria-pressed="false" data-view="perfiles">Perfiles</button><button aria-pressed="false" data-view="buscar">Buscar</button></div>
+<figcaption>Vista ilustrativa de PoxiTV con títulos de ejemplo</figcaption></figure></div>
+<section id="planes"><div class="eyebrow">Planes de acceso</div><h2>Elige cuántas pantallas necesitas.</h2><p>Precios en pesos mexicanos por el periodo completo.</p>
+<div class="cards">
+<article class=""><div class="line"><h3>Mensual</h3></div><div class="price">$49.50 <small>MXN</small></div><p>30 días &nbsp; · &nbsp; 1 pantalla</p><button data-plan="mensual" class="btn ">Elegir Mensual</button></article><article class="featured"><div class="line"><h3>Trimestral Pro</h3><span class="badge">3 meses</span></div><div class="price">$124.50 <small>MXN</small></div><p>90 días &nbsp; · &nbsp; 2 pantallas simultáneas</p><button data-plan="trimestral" class="btn mint">Elegir Trimestral Pro</button></article><article class=""><div class="line"><h3>Anual Familiar</h3></div><div class="price">$399.50 <small>MXN</small></div><p>365 días &nbsp; · &nbsp; 4 pantallas simultáneas</p><button data-plan="anual" class="btn ">Elegir Anual Familiar</button></article>
+</div></section><section class="guide" id="instalar"><div><div class="eyebrow">Guía de instalación</div><h2>Instala PoxiTV en tu pantalla.</h2><p>Selecciona tu dispositivo.</p><details style="margin-top:16px"><summary>Abrir esta guía en el celular con un QR</summary><img src="/qr.png" loading="lazy" width="200" height="200" alt="Código QR de poxitv.onrender.com/instalar"><p class="note">Escanea con la cámara del celular para seguir los pasos junto a tu TV.</p></details><div id="movie"><video controls playsinline preload="none" poster="/portada.jpg" aria-label="Guía visual para instalar PoxiTV en Google TV" src="/guia-gtv.mp4"></video><p class="note">Guía con sonido y subtítulos · 1 min 24 s · <a class="tip" href="/guia-gtv.mp4" download>Descargar video</a></p></div><div id="devices" class="switch"><button data-device="tv" aria-pressed="true">Google TV / Android TV</button><button data-device="phone" aria-pressed="false">Android móvil</button><button data-device="other" aria-pressed="false">Roku / Samsung</button></div></div>
+<div class="panel">
+<ol id="tv">
+<li><strong>Abre Apps en tu Google TV</strong><p>Pulsa Inicio en el control. Sube hasta el menú, entra en Apps y baja hasta Buscar aplicaciones y juegos. Pulsa OK.</p><div class="scene"><img loading="lazy" src="/google.jpg" alt="Menú superior de Google TV con Apps marcado"><span></span></div></li>
+<li><strong>Busca Downloader by AFTVnews</strong><p>Escribe el nombre completo. Antes de instalar, compara el icono y el nombre con esta ficha.</p>
+<a class="correct" href="https://play.google.com/store/apps/details?id=com.esaba.downloader" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/icon.png" alt="Icono oficial de Downloader"><div>Downloader by AFTVnews<br><small>Ver en Google Play ↗</small></div></a><p>Elige Instalar y luego Abrir. Acepta el aviso inicial si aparece.</p>
+<details><summary>¿Ves “Downloader for TV”?</summary><p>Esta captura corresponde a otra aplicación. Regresa a la tienda y busca el nombre que incluye AFTVnews.</p><img class="example" loading="lazy" src="otra.png" alt="Otra aplicación llamada Downloader for TV"></details></li>
+<li><strong>Escribe el código en Downloader</strong><p>En Home, selecciona el campo de dirección con OK. Escribe estos siete números con el control de tu TV.</p>
+<div class="url"><input id="address" readonly value="8351294" onclick="this.select()" aria-label="Código de Downloader"><button class="btn" id="copy">Copiar</button></div><small id="copyStatus" role="status"></small>
+<img class="example" loading="lazy" src="/campo.jpg" alt="Downloader con el código 8351294 y el botón Go"></li>
+<li><strong>Selecciona Go y pulsa OK</strong><p>Espera a que termine la descarga. Si el código falla, escribe la dirección que aparece en el video.</p><p class="tip">github.com/Poxym/poxitv-downloads/raw/main/tv.apk</p></li>
+<li><strong>Permite instalar desde Downloader</strong><p>Si aparece un bloqueo, abre Ajustes desde el aviso y activa el permiso de instalación solo para Downloader. Pulsa Atrás. Si el instalador se cerró, abre Files y selecciona tv.apk.</p></li>
+<li><strong>Confirma que dice PoxiTV</strong><p>Selecciona Instalar, espera y pulsa Abrir. Escribe tu usuario y código de PoxiTV. Selecciona tu perfil.</p></li>
+<li><strong>Desactiva el permiso</strong><p>En Ajustes → Apps → Acceso especial → Instalar apps desconocidas, desactiva Downloader. Los nombres pueden variar según tu televisor.</p></li></ol>
+<ol id="phone" hidden><li><strong>Descarga el archivo</strong><p>Pulsa Descargar APK en este teléfono o tableta y abre el archivo de Descargas.</p></li><li><strong>Confirma la instalación</strong><p>Si Android lo solicita, permite la instalación desde tu navegador. Pulsa Instalar y luego retira ese permiso.</p></li><li><strong>Abre PoxiTV</strong><p>Ingresa tu usuario y código de acceso.</p></li></ol>
+<div id="other" hidden><h3>Roku y Samsung con Tizen</h3><p>Estos sistemas no instalan archivos APK. Solicita a tu administrador la versión específica para tu dispositivo.</p></div>
+</div></section></main>
+<footer><img class="logo" src="public/assets/logo.png" alt="PoxiTV"><a href="#inicio">Volver arriba ↑</a></footer></div>
+<div id="buy" hidden role="dialog" aria-modal="true" aria-labelledby="title"><form class="panel" id="order">
+<div class="line"><h3 id="title">Tu plan</h3><button id="close" type="button" aria-label="Cerrar">×</button></div>
+<p id="summary"></p><label>Usuario<input required name="username" minlength="3" maxlength="40" autocomplete="username"></label>
+<label>Correo electrónico<input required name="email" type="email" maxlength="160" autocomplete="email"></label>
+<label>Forma de pago<select name="method"><option value="mercadopago">Mercado Pago</option><option value="whatsapp">Transferencia por WhatsApp</option></select></label>
+<p class="note">Confirma el importe antes de pagar. La activación de tu cuenta se confirma por separado.</p>
+<button id="submitOrder" class="btn mint">Continuar</button><p id="status" role="status"></p><a id="wa" class="btn" hidden rel="noopener noreferrer" target="_blank">Abrir WhatsApp</a>
+</form></div>
+<script>
+(function(){
+var get=function(id){return document.getElementById(id)}, form=get('order'),modal=get('buy'),last,plan,serial=0;
+function toggle(group,btn){var buttons=get(group).querySelectorAll('button');for(var i=0;i<buttons.length;i++)buttons[i].setAttribute('aria-pressed',String(buttons[i]===btn))}
+get('views').onclick=function(e){
+ var key=e.target.dataset.view;if(!key)return;
+ toggle('views',e.target);get('shot').src='/public/assets/poxi-'+key+'.jpg';get('shot').alt='Vista de PoxiTV · '+e.target.textContent
+};
+get('devices').onclick=function(e){
+ var key=e.target.dataset.device;if(!key)return;
+ get('movie').hidden=key!=='tv';document.querySelector('video').pause();toggle('devices',e.target);['tv','phone','other'].forEach(function(id){get(id).hidden=id!==key})
+};
+
+get('copy').onclick=function(){
+ function manual(){get('address').select();get('copyStatus').textContent='Selecciona Copiar en el menú del dispositivo.'}
+ if(!navigator.clipboard)return manual();
+ navigator.clipboard.writeText(get('address').value).then(function(){get('copyStatus').textContent='Código copiado'},manual)
+};
+function close(){serial++;modal.hidden=true;document.body.style.overflow='';form.reset();if(last)last.focus()}
+get('close').onclick=close;
+modal.onclick=function(e){if(e.target===modal)close()};
+document.onkeydown=function(e){
+ if(modal.hidden)return;
+ if(e.key==='Escape')close();
+ if(e.key==='Tab'){
+ var first=get('close'),end=get('wa').hidden?get('submitOrder'):get('wa');
+ if(e.shiftKey&&document.activeElement===first){e.preventDefault();end.focus()}
+ else if(!e.shiftKey&&document.activeElement===end){e.preventDefault();first.focus()}
+ }
+};
+Array.prototype.forEach.call(document.querySelectorAll('[data-plan]'),function(b){
+ b.onclick=function(){last=b;plan=b.dataset.plan;get('summary').textContent=b.parentNode.querySelector('h3').textContent+' · '+b.parentNode.querySelector('.price').textContent;
+ get('status').textContent='';get('wa').hidden=true;get('submitOrder').disabled=false;modal.hidden=false;document.body.style.overflow='hidden';form.elements.username.focus()}
+});
+form.oninput=function(){get('wa').hidden=true;get('status').textContent='';serial++;get('submitOrder').disabled=false};
+form.onsubmit=function(e){
+ e.preventDefault();var id=++serial;get('submitOrder').disabled=true;get('status').textContent='Preparando tu solicitud…';get('wa').hidden=true;
+ fetch('https://odisium-roku-server.onrender.com/api/public/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({plan:plan,username:form.elements.username.value,email:form.elements.email.value,method:form.elements.method.value})})
+ .then(function(r){return r.json()}).then(function(data){
+ if(id!==serial)return;
+ if(data.checkoutUrl){location.assign(data.checkoutUrl);return}
+ get('status').textContent=data.error||data.instructions||'Inténtalo de nuevo.';
+ if(data.whatsappUrl){get('wa').href=data.whatsappUrl;get('wa').hidden=false}
+ get('submitOrder').disabled=false
+ }).catch(function(){if(id===serial){get('status').textContent='No se pudo conectar. Inténtalo de nuevo.';get('submitOrder').disabled=false}})
+};
+if(location.pathname==='/comprar')get('planes').scrollIntoView();
+if(location.search.indexOf('pago=')>=0){get('notice').hidden=false;get('notice').textContent='Revisa el estado del pago en Mercado Pago. Conserva el comprobante para confirmar tu acceso.'}
+})();
+</script></body></html>
